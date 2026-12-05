@@ -2,7 +2,6 @@ package org.tux.person;
 
 import io.quarkus.data.hibernate.RecordEntity;
 import io.quarkus.data.hibernate.RecordRepository;
-import io.quarkus.data.hibernate.WithId;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
